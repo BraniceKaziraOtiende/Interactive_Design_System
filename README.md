@@ -2,7 +2,6 @@
 
 A Unity interactive dance experience built with Mixamo characters, animated UI transitions, and audio management.
 
-**Project for [Course/Assignment Name] – [Your Name / Student ID]**
 
 ## Project Description
 
